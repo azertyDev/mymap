@@ -110,7 +110,7 @@ export class TileEngine {
 
     // Try local tile first for zoom levels that we have downloaded
     if (this.source.url === osmUrl && z <= TileEngine.LOCAL_MAX_ZOOM) {
-      const localUrl = `/tiles/${z}/${x}/${y}.png`;
+      const localUrl = `${import.meta.env.BASE_URL}tiles/${z}/${x}/${y}.png`;
       img.src = localUrl;
 
       img.onload = () => {
